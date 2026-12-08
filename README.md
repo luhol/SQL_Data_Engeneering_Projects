@@ -9,7 +9,7 @@ The following projects are a colection of SQL projects
  ## Projects
 
  ### [1.EDA](/Intro/) - Exploratory Data Analysis
- ![Project 1 Overview](Project_1\Images\1_1_Project1_EDA.png)
+ ![Project 1 Overview](\Project_1\Images\1_1_Project1_EDA.png)
 
  SQL - driven analysis of data engineer job market trends using advanced querying techniques
 
